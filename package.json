@@ -1,0 +1,28 @@
+{
+  "name": "product-browser-api",
+  "version": "1.0.0",
+  "description": "Production-quality Node.js/Express API for browsing products with Prisma and PostgreSQL",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "tsc --noEmit",
+    "seed": "ts-node src/scripts/seed.ts",
+    "db:generate": "prisma generate --schema=src/prisma/schema.prisma",
+    "db:studio": "prisma studio --schema=src/prisma/schema.prisma"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "prisma": "^5.14.0",
+    "@prisma/client": "^5.14.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2"
+  },
+  "keywords": ["express", "prisma", "postgresql", "api", "pagination"],
+  "license": "MIT"
+}

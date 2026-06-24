@@ -1,0 +1,14 @@
+# Neon PostgreSQL configuration reference
+# This project uses Neon for serverless PostgreSQL hosting.
+# Connection URL format: postgresql://<user>:<password>@<endpoint>.neon.tech/<dbname>
+#
+# Steps to configure:
+# 1. Create a Neon project at https://neon.tech
+# 2. Copy the connection string from the dashboard
+# 3. Set DATABASE_URL in your environment (Render, .env, etc.)
+#
+# Benefits of Neon for this project:
+# - Serverless scaling: handles 200k+ products without manual provisioning
+# - Branching: create isolated branches for testing schema changes
+# - Point-in-time restore: protect against accidental data loss
+# - Connection pooling: built-in PgBouncer prevents connection exhaustion under load
